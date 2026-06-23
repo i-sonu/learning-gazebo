@@ -1,0 +1,5 @@
+# local environments and build artifacts (not part of the project source)
+ros_venv/
+ros2_ws/
+__pycache__/
+*.pyc
